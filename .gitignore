@@ -1,0 +1,27 @@
+# Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Datasets
+**/data/MNIST/
+**/data/*.csv
+**/data/*.zip
+**/data/raw/
+
+# Model Files (pkl, pth)
+**/models/*.pkl
+**/models/*.pth
+
+# IDE and System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
